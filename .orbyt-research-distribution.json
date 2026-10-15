@@ -5,19 +5,19 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "37442c9ce043e2ece6e5faef93dad4309bbf3f14c4160940260129dedbf14292"
+      "sha256": "4acff05b73d18c8009c08d09ca9076e6356bff8830d3b419ccdefa09a935b47c"
     },
     {
       "path": "CITATION.cff",
-      "sha256": "2be2a1ae5cfdf76a993d9f1edf2e0ca56ef9c4e12381249c024ecd69516b4308"
+      "sha256": "ad686aed638b7bdaebcdfca49511937974aaf836d8873fa07543eb6f3e0a0d97"
     },
     {
       "path": "LICENSE",
-      "sha256": "f3c5605c29cc3323b2bce72e16b55ffefc12eb5d7f762e9864fcf2af2c11f630"
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
     },
     {
       "path": "README.md",
-      "sha256": "392816615b8d52396b63a3bb1e91b6331235fd9d9c8f2a0c4f472f77881aedef"
+      "sha256": "10593e4b5d492855b56c676987d90e600f3edc23cde8ebd6ea788f9af450c7e0"
     },
     {
       "path": "data/failure-corpus-2026-09-02.json",
@@ -33,7 +33,7 @@
     },
     {
       "path": "metadata.json",
-      "sha256": "cb645cb7c0a54153c21ee4049dbf7fe7b4b66893a1a1b6b62d65b498359cb1d8"
+      "sha256": "8254f2585e1ce962ffe4c8ceb268f965a291c108e0f3b3838691f3470877e0be"
     }
   ]
 }
