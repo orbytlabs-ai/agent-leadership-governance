@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "generator": "orbyt-research-distribution",
+  "target": "agent-leadership-governance",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "37442c9ce043e2ece6e5faef93dad4309bbf3f14c4160940260129dedbf14292"
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "2be2a1ae5cfdf76a993d9f1edf2e0ca56ef9c4e12381249c024ecd69516b4308"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "f3c5605c29cc3323b2bce72e16b55ffefc12eb5d7f762e9864fcf2af2c11f630"
+    },
+    {
+      "path": "README.md",
+      "sha256": "392816615b8d52396b63a3bb1e91b6331235fd9d9c8f2a0c4f472f77881aedef"
+    },
+    {
+      "path": "data/failure-corpus-2026-09-02.json",
+      "sha256": "efbe0e55e43415c514e187c81b1ab44ab36487dba993860bb7c37e290148f070"
+    },
+    {
+      "path": "data/independent-coding-2026-09-13.json",
+      "sha256": "1aca107bdd71f371ac74895f4444e22befe57380d0482bc2fe45252efa6bc297"
+    },
+    {
+      "path": "data/study-runs-2026-09-15.json",
+      "sha256": "c41614ac26e5162d9569be200c28b05edb07dc634e8969324f0526c4da2b11c2"
+    },
+    {
+      "path": "metadata.json",
+      "sha256": "cb645cb7c0a54153c21ee4049dbf7fe7b4b66893a1a1b6b62d65b498359cb1d8"
+    }
+  ]
+}

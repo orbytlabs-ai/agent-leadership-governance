@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "id": "paper:agent-leadership-governance",
+  "slug": "agent-leadership-governance",
+  "lane": "paper",
+  "status": "published",
+  "title": "Governing an Agent Leadership Team: Guardrail, Kill-Switch, and Liveness Patterns from a One-Human Autonomous Organization",
+  "canonical_url": "https://www.orbytlabs.ai/research/agent-leadership-governance",
+  "target": "agent-leadership-governance",
+  "path": "README.md",
+  "first_published": "2026-09-03",
+  "revised": "2026-09-18",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "record_sha256": "e7d1e76267325c2fa761b1b5e71c548ad408f7203999193b89bb2f15453341f1",
+  "doi": "10.5281/zenodo.22683647",
+  "citation": "Bartak, J. (2026). Governing an Agent Leadership Team: Guardrail, Kill-Switch, and Liveness Patterns from a One-Human Autonomous Organization (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.22683647",
+  "history": [
+    {
+      "version": "1.0.0",
+      "date": "2026-09-18",
+      "kind": "initial",
+      "changed": []
+    }
+  ],
+  "record": {
+    "title": "Governing an Agent Leadership Team: Guardrail, Kill-Switch, and Liveness Patterns from a One-Human Autonomous Organization",
+    "description": "Guardrail, kill-switch, and liveness patterns from a company run by twelve agent seats under one human, each seat one agent with a written charter. Three guardrail tiers, a single-file kill switch that stops the whole org, positive-observation liveness, and a published corpus of 66 documented failures, half of them failures of the instruments.",
+    "measured": "Preprint published Sep, 2 2026 on this site. Zenodo deposit landed Sep, 9 2026, DOI 10.5281/zenodo.22683647.",
+    "authors": [
+      {
+        "givenNames": "Justin",
+        "familyNames": "Bartak",
+        "orcid": "0009-0005-2615-3624",
+        "affiliation": "Purecraft LLC"
+      }
+    ],
+    "publication_date": "2026-09-03",
+    "revised": "2026-09-18",
+    "abstract": [
+      "Half of the documented engineering failures at one company running an agent organization, 33 of 66 in a single-rater, agent-coded corpus, were failures of its own instruments: tests, guards, gates or metrics that could not fail, could not see, or measured a proxy. We operate the organization studied: twelve named seats, nine running a language model, hold a reporting, proposing and publishing cadence under one accountable human. The corpus (`public/failure-corpus.json`, 2026-09-02) spans 2026-06-09 to 2026-09-02 with eleven undated items; 42 of 66 carry a named countermeasure, and verification gaps are the largest class at 33.",
+      "The ledger (`public/autonomy-ledger.json`, 2026-09-02) records 65 seat runs over six weeks, 2026-07-21 to 2026-09-01, at 84.6 percent completion, six of the 55 completions being panel-written observer rows; the frozen 80.0 percent baseline shares its 30 rows, and the 4.6-point gap is within two runs' movement. Forty-five decisions went to an append-only log (`docs/org/decision-log.md`); the organization kill switch was pulled once, on 2026-08-20. The corpus has no agent-failure class and one rater assigned every class, so the share is exploratory rather than a comparison.",
+      "The design law that survived is positive observation: a control is live only when its refusal has been observed, and a monitor that could not look reports NOT OBSERVED rather than clean. That verdict is printed; at the layer that escalates, a monitor that could not look and one that saw health are the same event. We contribute a three-tier guardrail model, positive-observation liveness, the published corpus, ten design principles, and a retrofit checklist."
+    ],
+    "findings": [
+      {
+        "title": "Half of the documented failures were failures of the instruments.",
+        "body": "Of 66 failures in the corpus read on 2026-09-02, 33 are verification gaps: tests, guards, gates or metrics that could not fail, could not see, or measured a proxy. The corpus carries no class for agent failure; the agents' own failures sit in the run ledger, on a different denominator."
+      },
+      {
+        "title": "Verification gaps are the largest class, and 42 of 66 carry a named countermeasure.",
+        "body": "The three-class taxonomy splits the corpus into 33 verification gaps, 18 operator-process failures and 15 external-behavior failures. 42 items carry a named countermeasure (13 guard scripts, 22 tests, one workflow and six other files) that now stands against the failure, which is 63.6 percent (public/failure-corpus.json, measured 2026-09-02)."
+      },
+      {
+        "title": "The seats completed 84.6 percent of 65 runs against a frozen 80.0 percent baseline.",
+        "body": "The fixed study population contains 65 runs from Jul, 21 2026 through Sep, 1 2026. Of these, 55 completed and 10 failed or were rejected. The rows record 47 discards. The completion rate is 84.6 percent, rounded from 55 divided by 65. The live aggregate includes later runs and the baseline frozen on Aug, 11 2026."
+      },
+      {
+        "title": "The organization kill switch was pulled exactly once, and 45 decisions went to an append-only log.",
+        "body": "The kill switch is a file. Its whole history is five commits, with one global halt set and lifted on 2026-08-20 during a domain change. The decision log held 45 entries on 2026-09-02, D-0001 on 2026-07-13 to D-0045 on 2026-09-02, and permits no edits: a correction is a new entry."
+      },
+      {
+        "title": "The design law that survived is positive observation.",
+        "body": "A control counts as live only when its refusal has been observed, and a monitor that could not look reports NOT OBSERVED rather than clean. The fence fails unless it watches a real denial, a canary watches the fence, and the dead-man switch judges run conclusions rather than the ledger the watched system writes."
+      }
+    ],
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "plain_citation": "Bartak, J. (2026). Governing an Agent Leadership Team: Guardrail, Kill-Switch, and Liveness Patterns from a One-Human Autonomous Organization (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.22683647",
+    "bibtex": "@misc{bartak2026governing,\n  author    = {Bartak, Justin},\n  title     = {Governing an Agent Leadership Team: Guardrail, Kill-Switch,\n              and Liveness Patterns from a One-Human Autonomous Organization},\n  year      = {2026},\n  publisher = {Zenodo},\n  doi       = {10.5281/zenodo.22683647},\n  url       = {https://doi.org/10.5281/zenodo.22683647}\n}",
+    "references": [
+      {
+        "title": "Agent-Native Dataset Design",
+        "doi": "10.5281/zenodo.19754393",
+        "url": "https://www.orbytlabs.ai/research/agent-native-datasets"
+      }
+    ],
+    "doi": "10.5281/zenodo.22683647",
+    "concept_doi": "10.5281/zenodo.22683646",
+    "zenodo_record_url": "https://zenodo.org/records/22683647",
+    "pdf_url": "https://www.orbytlabs.ai/research/agent-leadership-governance/agent-leadership-governance.pdf",
+    "data": [
+      {
+        "path": "data/failure-corpus-2026-09-02.json",
+        "label": "The failure corpus exactly as the paper read it",
+        "sha256": "efbe0e55e43415c514e187c81b1ab44ab36487dba993860bb7c37e290148f070",
+        "source_url": "https://www.orbytlabs.ai/research/agent-leadership-governance/failure-corpus-2026-09-02.json"
+      },
+      {
+        "path": "data/independent-coding-2026-09-13.json",
+        "label": "The independent blind coding of the same corpus",
+        "sha256": "1aca107bdd71f371ac74895f4444e22befe57380d0482bc2fe45252efa6bc297",
+        "source_url": "https://www.orbytlabs.ai/research/agent-leadership-governance/independent-coding-2026-09-13.json"
+      },
+      {
+        "path": "data/study-runs-2026-09-15.json",
+        "label": "The fixed study population of seat runs",
+        "sha256": "c41614ac26e5162d9569be200c28b05edb07dc634e8969324f0526c4da2b11c2",
+        "source_url": "https://www.orbytlabs.ai/research/agent-leadership-governance/study-runs-2026-09-15.json"
+      }
+    ]
+  }
+}

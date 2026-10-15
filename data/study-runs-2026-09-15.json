@@ -1,0 +1,545 @@
+{
+  "what": "A fixed set of study runs that reproduces the governance paper's run totals.",
+  "rule": "Before the September 15 edit, app/(site)/research/agent-leadership-governance/page.tsx states the study window as 2026-07-21 through 2026-09-01 at lines 106 and 124. Line 106 includes panel observer rows. The page does not specify a seat roster or outcome filter. This export includes both boundary dates and uses the linked ledger metric in scripts/lib/autonomy-ledger.cjs: completion, failure and rejected count as runs. It excludes skip, halted and infrastructure. It applies no seat filter or deduplication.",
+  "window": {
+    "start": "2026-07-21",
+    "end": "2026-09-01"
+  },
+  "seats": [
+    "chief-of-staff",
+    "engineering",
+    "innovation",
+    "legal",
+    "marketing",
+    "operations",
+    "product",
+    "quality",
+    "revenue"
+  ],
+  "count": 65,
+  "sha256": "35c546dddddad9c7ff461ab01cc92e5bc43cfd956becf9cc837704a820f5920d",
+  "canonicalOrder": "Write each row's fields in this order: run_id, seat, date, outcome, discarded_count, lessons_gated. Sort rows by date, seat and run_id in ascending UTF-16 code unit order. Break remaining ties using each row's compact JSON string in the same comparison order. Compute SHA256 over the UTF-8 bytes of JSON.stringify(rows), without a trailing newline.",
+  "license": "CC BY 4.0",
+  "rows": [
+    {
+      "run_id": "29860170862",
+      "seat": "product",
+      "date": "2026-07-21",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "29913964399",
+      "seat": "legal",
+      "date": "2026-07-22",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "29926201200",
+      "seat": "product",
+      "date": "2026-07-22",
+      "outcome": "failure",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "30001784234",
+      "seat": "engineering",
+      "date": "2026-07-23",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "30028172403",
+      "seat": "marketing",
+      "date": "2026-07-23",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "30025036101",
+      "seat": "quality",
+      "date": "2026-07-23",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "30103366923",
+      "seat": "chief-of-staff",
+      "date": "2026-07-24",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "30166850648",
+      "seat": "marketing",
+      "date": "2026-07-25",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "30353497358",
+      "seat": "marketing",
+      "date": "2026-07-28",
+      "outcome": "failure",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "30446794254",
+      "seat": "legal",
+      "date": "2026-07-29",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "30459606830",
+      "seat": "product",
+      "date": "2026-07-29",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "30537001816",
+      "seat": "engineering",
+      "date": "2026-07-30",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "30565114007",
+      "seat": "marketing",
+      "date": "2026-07-30",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "30561371149",
+      "seat": "quality",
+      "date": "2026-07-30",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "30642642657",
+      "seat": "chief-of-staff",
+      "date": "2026-07-31",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "30711459900",
+      "seat": "innovation",
+      "date": "2026-08-01",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "30758439805",
+      "seat": "operations",
+      "date": "2026-08-02",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "30770259866",
+      "seat": "operations",
+      "date": "2026-08-02",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "30758439805",
+      "seat": "revenue",
+      "date": "2026-08-02",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "30770259866",
+      "seat": "revenue",
+      "date": "2026-08-02",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "30903863317",
+      "seat": "marketing",
+      "date": "2026-08-04",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "31000492723",
+      "seat": "legal",
+      "date": "2026-08-05",
+      "outcome": "failure",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31013790118",
+      "seat": "product",
+      "date": "2026-08-05",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31096566440",
+      "seat": "engineering",
+      "date": "2026-08-06",
+      "outcome": "failure",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "31186597514",
+      "seat": "chief-of-staff",
+      "date": "2026-08-07",
+      "outcome": "failure",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31267419836",
+      "seat": "marketing",
+      "date": "2026-08-08",
+      "outcome": "failure",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "31427444514",
+      "seat": "chief-of-staff",
+      "date": "2026-08-10",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "31373274448",
+      "seat": "engineering",
+      "date": "2026-08-10",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31373276684",
+      "seat": "legal",
+      "date": "2026-08-10",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31426532139",
+      "seat": "quality",
+      "date": "2026-08-10",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31584977716",
+      "seat": "legal",
+      "date": "2026-08-12",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "31600084684",
+      "seat": "product",
+      "date": "2026-08-12",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "31688969118",
+      "seat": "engineering",
+      "date": "2026-08-13",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "31714464095",
+      "seat": "innovation",
+      "date": "2026-08-13",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "31710264625",
+      "seat": "legal",
+      "date": "2026-08-13",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "31720972207",
+      "seat": "marketing",
+      "date": "2026-08-13",
+      "outcome": "completion",
+      "discarded_count": 2,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "31723216327",
+      "seat": "marketing",
+      "date": "2026-08-13",
+      "outcome": "failure",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31705885580",
+      "seat": "product",
+      "date": "2026-08-13",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31711932583",
+      "seat": "quality",
+      "date": "2026-08-13",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31718188510",
+      "seat": "quality",
+      "date": "2026-08-13",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31808720051",
+      "seat": "chief-of-staff",
+      "date": "2026-08-14",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31760994470",
+      "seat": "operations",
+      "date": "2026-08-14",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31760994470",
+      "seat": "revenue",
+      "date": "2026-08-14",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31895621673",
+      "seat": "marketing",
+      "date": "2026-08-15",
+      "outcome": "failure",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "31923134154",
+      "seat": "chief-of-staff",
+      "date": "2026-08-16",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "31973282677",
+      "seat": "marketing",
+      "date": "2026-08-16",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "32035639811",
+      "seat": "chief-of-staff",
+      "date": "2026-08-17",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "32259059110",
+      "seat": "chief-of-staff",
+      "date": "2026-08-19",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "32237380895",
+      "seat": "legal",
+      "date": "2026-08-19",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "32254541924",
+      "seat": "product",
+      "date": "2026-08-19",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "32487824871",
+      "seat": "chief-of-staff",
+      "date": "2026-08-21",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "32642293828",
+      "seat": "chief-of-staff",
+      "date": "2026-08-23",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "32652967384",
+      "seat": "quality",
+      "date": "2026-08-23",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "32854781605",
+      "seat": "chief-of-staff",
+      "date": "2026-08-25",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "32899217058",
+      "seat": "engineering",
+      "date": "2026-08-25",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "32953458172",
+      "seat": "legal",
+      "date": "2026-08-26",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "32916603490",
+      "seat": "marketing",
+      "date": "2026-08-26",
+      "outcome": "failure",
+      "discarded_count": 11,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "32970979999",
+      "seat": "product",
+      "date": "2026-08-26",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "33123488136",
+      "seat": "chief-of-staff",
+      "date": "2026-08-27",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "33108117834",
+      "seat": "engineering",
+      "date": "2026-08-27",
+      "outcome": "completion",
+      "discarded_count": 1,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "33130456263",
+      "seat": "marketing",
+      "date": "2026-08-28",
+      "outcome": "completion",
+      "discarded_count": 2,
+      "lessons_gated": 1
+    },
+    {
+      "run_id": "33129069073",
+      "seat": "quality",
+      "date": "2026-08-28",
+      "outcome": "failure",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "33264264198",
+      "seat": "chief-of-staff",
+      "date": "2026-08-29",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "33535510984",
+      "seat": "chief-of-staff",
+      "date": "2026-09-01",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    },
+    {
+      "run_id": "33551188842",
+      "seat": "innovation",
+      "date": "2026-09-01",
+      "outcome": "completion",
+      "discarded_count": 0,
+      "lessons_gated": 0
+    }
+  ]
+}
