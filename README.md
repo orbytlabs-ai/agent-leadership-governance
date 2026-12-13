@@ -2,11 +2,11 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22683647.svg)](https://doi.org/10.5281/zenodo.22683647) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Preprint by Justin Bartak (Purecraft LLC). Published 2026-09-03.
+Preprint by Justin Bartak, Orbyt Labs (Purecraft LLC). Published 2026-09-03.
 
 Author: Justin Bartak, ORCID [0009-0005-2615-3624](https://orcid.org/0009-0005-2615-3624), Wikidata [Q139551829](https://www.wikidata.org/wiki/Q139551829). Organization: Orbyt Labs, Wikidata [Q139551916](https://www.wikidata.org/wiki/Q139551916), https://www.orbytlabs.ai.
 
-Version 1.0.1, content revised 2026-09-18. This version numbers this summary record, not the paper. The paper's DOI below is the deposited version; a new version of this record does not mint a new DOI.
+Version 1.0.2, content revised 2026-09-18. This version numbers this summary record, not the paper. The paper's DOI below is the deposited version; a new version of this record does not mint a new DOI.
 
 Canonical page: https://www.orbytlabs.ai/research/agent-leadership-governance
 

@@ -10,9 +10,9 @@
   "path": "README.md",
   "first_published": "2026-09-03",
   "revised": "2026-09-18",
-  "version": "1.0.1",
-  "tag": "v1.0.1",
-  "record_sha256": "7eeab1ea1cea4bbfbd5048f3b6f957e35d08ae9d444556dfa34ef71268fea06a",
+  "version": "1.0.2",
+  "tag": "v1.0.2",
+  "record_sha256": "33c113b3b6fc1ebad2cf9c4d3c27823247b3fb94c030833ecc85c0ee7231bdc7",
   "doi": "10.5281/zenodo.22683647",
   "citation": "Bartak, J. (2026). Governing an Agent Leadership Team: Guardrail, Kill-Switch, and Liveness Patterns from a One-Human Autonomous Organization (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.22683647",
   "history": [
@@ -34,6 +34,15 @@
         "measured"
       ],
       "reason": "presentation: dates rendered as ISO 8601; citation metadata added"
+    },
+    {
+      "version": "1.0.2",
+      "date": "2026-09-18",
+      "kind": "patch",
+      "changed": [
+        "authors"
+      ],
+      "reason": "author affiliation now reads Orbyt Labs (Purecraft LLC), the same entity; no finding or number changed"
     }
   ],
   "record": {
@@ -45,7 +54,7 @@
         "givenNames": "Justin",
         "familyNames": "Bartak",
         "orcid": "0009-0005-2615-3624",
-        "affiliation": "Purecraft LLC"
+        "affiliation": "Orbyt Labs (Purecraft LLC)"
       }
     ],
     "publication_date": "2026-09-03",
